@@ -1,0 +1,2 @@
+# Minzz
+Saya pemula 
